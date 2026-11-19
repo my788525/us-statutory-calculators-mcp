@@ -1,0 +1,56 @@
+{
+  "name": "us-statutory-calculators-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic 2026 US Statutory Calculators & Dispute Audit Frameworks for AI Agents (Cursor, Claude Desktop, Antigravity, Windsurf).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "us-statutory-calculators-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "model-context-protocol",
+    "claude-desktop",
+    "cursor",
+    "cursor-mcp",
+    "windsurf",
+    "calculators",
+    "us-laws",
+    "tax-audit",
+    "car-loan-calculator",
+    "dealer-fees",
+    "fincen-boi",
+    "severance-calculator",
+    "flsa",
+    "fcra",
+    "security-deposit"
+  ],
+  "author": "Matrix LegalTech Consortium <support@fisctalk.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/my788525/us-statutory-calculators-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/my788525/us-statutory-calculators-mcp/issues"
+  },
+  "homepage": "https://github.com/my788525/us-statutory-calculators-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
