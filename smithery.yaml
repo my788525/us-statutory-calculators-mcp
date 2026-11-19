@@ -1,0 +1,7 @@
+# Smithery configuration for us-statutory-calculators-mcp
+startCommand:
+  type: stdio
+  config:
+    command: node
+    args:
+      - dist/index.js
