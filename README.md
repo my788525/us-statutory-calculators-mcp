@@ -137,3 +137,16 @@ For in-depth statutory tools, live calculators, and legal guides, visit our netw
 * **Tenant Security Deposit Defense**: [ReloFig](https://relofig.com) & [SecurFig](https://securfig.com)
 * **Child Support Arrears Auditing**: [ChildSupportFig](https://childsupportfig.com)
 * **Developer Standards & Units**: [DevFixPro](https://devfixpro.com) & [UnitFig](https://unitfig.com)
+
+### Companion Web Calculators (2026–2027)
+
+* **Social Security, IRMAA & Form SSA-44**: [SSACalc](https://ssacalc.com)
+* **Estate Tax, Transfer Tax & Probate**: [EstateFig](https://estatefig.com)
+* **Traffic Tickets, Points & Driver License Compact**: [TicketFig](https://ticketfig.com)
+* **Tenant Security Deposit Return Deadlines**: [TenantFig](https://tenantfig.com)
+* **HOA Reserve Funds & Fine Compliance**: [HOAFig](https://hoafig.com)
+* **Mortgage, APR & TRID Closing Cost Audits**: [RateFig](https://ratefig.com)
+* **W-4, Standard Deduction & Paycheck Tax**: [PayCalcFig](https://paycalcfig.com)
+* **401(k), RMD & Roth Conversion Modeling**: [CompoundFig](https://compoundfig.com)
+* **Home Remodel Cost & Permit Benchmarks**: [RenoFig](https://renofig.com)
+* **Insurance Umbrella & ACA Planning**: [InsurTool](https://insurtool.com)
